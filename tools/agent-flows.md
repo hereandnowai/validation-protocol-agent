@@ -1,5 +1,7 @@
 # VPA agent flows (to be built)
 
+Build each one as a Copilot Studio workflow with the **When called by an agent** trigger. Power Automate cloud flows cannot be added to the agent as tools.
+
 | Flow | Tool description to give the agent | Inputs | Returns |
 |---|---|---|---|
 | Register equipment | Save equipment details for a new validation. Use after the engineer confirms them. | the equipment fields | equipment ID, or the name of a missing field |

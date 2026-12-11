@@ -1,12 +1,12 @@
 # Power Automate workflow design (designed, not built)
 
-Build as agent flows (called by the agent) or cloud flows. Agent flows consume Copilot Credits; cloud flows with premium connectors need Power Automate licensing. Check current terms before choosing.
+Build the flows the agent calls as Copilot Studio workflows with the **When called by an agent** trigger. In the new Copilot Studio experience, Power Automate cloud flows cannot be added to the agent as tools. Workflows consume Copilot Credits. Check current terms before building.
 
 ## Flow 1: Register equipment
 Trigger: called by the agent with the equipment fields. Check mandatory fields; if any is empty, return its name so the agent asks for it. Add a row to `vpa_equipment`. Return the equipment ID.
 
 ## Flow 2: Analyze document
-Trigger: file added to the SharePoint library "VPA Documents" (columns: Equipment ID, Document type, Approval status).
+Trigger: called by the agent with the equipment ID and a link to a file in the SharePoint library "VPA Documents" (columns: Equipment ID, Document type, Approval status).
 1. Get file content.
 2. Extract text with AI Builder (document processing or a prompt). Ask for JSON rows: quoted requirement, page or section, category, obligation, criterion exactly as written or empty.
 3. Check each quote exists in the extracted text. Discard and log rows that do not.
