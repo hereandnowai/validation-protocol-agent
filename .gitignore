@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+workspace/
+examples/project.json
+.DS_Store
+social-media-content/
+.env
