@@ -1,11 +1,13 @@
 # Tools that can be connected to VPA
 
-**None of these is connected yet.** This is the list of what the agent needs to save records, read files from SharePoint, generate documents and run approvals. Action names and licence tiers can change: check the connector's page in your environment.
+**Tried in our lab (December 2026):** the Dataverse MCP Server (read tools only) and one read-only SharePoint action are on the agent and answered a test. Connections were also created for Outlook, Teams, Word Online (Business) and Approvals, then those actions were removed so the agent cannot send anything; they are not tested. AI Builder and the flows are not connected.
+
+This is the list of what the agent needs to save records, read files from SharePoint, generate documents and run approvals. Action names and licence tiers can change: check the connector's page in your environment.
 
 | Tool | Type | What VPA uses it for | Module | Licence |
 |---|---|---|---|---|
 | Microsoft Dataverse | Connector | Store equipment, requirements, risks, tests, deviations, approvals | All | Premium (confirm) |
-| Dataverse MCP Server | MCP server | Let the agent read and write those tables | All | Check Microsoft's MCP terms |
+| Dataverse MCP Server | MCP server | Let the agent read and write those tables | All | Premium (shown when connecting) |
 | SharePoint | Connector | Equipment documents, evidence, approved outputs | 2, 6 | Standard (confirm) |
 | AI Builder prompt or document processing | Step inside a workflow (see the note below) | Extract requirements from PDF, Word, Excel | 2, 3 | AI Builder capacity or Copilot Credits |
 | Word Online (Business) | Connector | Fill the company's Word template (Populate a Microsoft Word template) | 5, 9 | Premium |
@@ -24,6 +26,6 @@
 
 ## How to connect one
 
-Open the agent, **Build** tab, **Tools**, add a tool, then pick the connector, workflow or MCP server and create its connection. Give each tool a clear description: the agent chooses tools by their descriptions. Connect with the least rights that work, and never give the agent a tool that can approve.
+Open the agent, **Build** tab, **Tools**, add a tool, then pick the connector, workflow or MCP server and create its connection. Give each tool a clear description: the agent chooses tools by their descriptions. Connect with the least rights that work, and never give the agent a tool that can approve. An MCP server lets you switch each of its tools on or off: the Dataverse one can create and delete data unless you turn those off.
 
 Microsoft's guide: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/add-tools-custom-agent

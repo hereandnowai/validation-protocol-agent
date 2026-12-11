@@ -35,15 +35,17 @@ Runs 1 to 4 were made before the skills were added.
 
 **Rerun of 4 with the skills:** passed. The agent used `vpa-draft-risk-assessment` and `vpa-generate-protocol` (open the step list above the reply to see this), filled only severity 6, and said no document defines a scoring scale.
 
+**Full run with the skills (11 December):** the four prompts above, then a failing result, a deviation with the traceability matrix, and the summary report, all behaved. Skills seen running: risk assessment, protocol, test results, deviations and report. The traceability skill did not load when the matrix was asked for together with the deviation. In prompt 3 the agent said it had "started a record", although nothing is saved.
+
 **Class exercise:** ask students to find the invented fact in the first answer 4, then find the line in the risk skill that prevents it.
 
 Answers vary from run to run. One passing run is not proof. Use the **Evaluate** tab with a test set before trusting it.
 
-**Not tested in the agent:** the other six skills, the full requirement table, deviation drafts, the traceability matrix, the summary report, and files attached in chat.
+**Not tested in the agent:** the document analysis skill and its requirement table, and files attached in chat.
 
 ## Costs observed
 
-Six replies in Preview used about 122 credits, between about 4 and 39 each. The most expensive one used two skills. Multiply by your class size before a lab session.
+The full run used about 150 credits. The check that used two tools used about 50. Multiply by your class size before a lab session.
 
 ## Sharing with a class
 
@@ -51,6 +53,6 @@ The agent is a **draft and not published**. A Copilot Studio trial cannot publis
 
 ## What is not configured
 
-- No topics, tools or flows. [tools](../tools/) lists what can be connected.
+- No topics or flows. [tools](../tools/) says which tools were connected and tested.
 - Records are not saved: the agent only remembers the current conversation. Saving needs Dataverse and flows (documents 05 and 06).
 - Chat attachments: Microsoft lists Excel attachments as experimental, so upload spreadsheets as knowledge or through SharePoint.
