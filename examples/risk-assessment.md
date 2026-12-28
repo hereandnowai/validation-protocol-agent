@@ -1,0 +1,19 @@
+# Validation risk assessment
+
+**DRAFT - REQUIRES REVIEW AND APPROVAL**
+
+HERE AND NOW Medical Technology Company (fictional company). Fictional demonstration data unless your own documents were uploaded.
+
+| ID | Risk | Failure mode | Effect | Severity | Occurrence | Detectability | Mitigation | Source | Requirements |
+|---|---|---|---|---|---|---|---|---|---|
+| RSK-001 | Spindle speed deviation | Spindle runs faster or slower than programmed | Surface finish or dimensional defects | 7 | 3 | 4 | Periodic speed verification | 05_sample_risk_assessment.xlsx, sheet 'Risk assessment (sample)' row 3 | REQ-001, REQ-019 |
+| RSK-002 | Coolant temperature drift | Coolant outside the operating range | Thermal growth causing dimensional error | 6 | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | Temperature monitoring | 05_sample_risk_assessment.xlsx, sheet 'Risk assessment (sample)' row 4 | REQ-002, REQ-024 |
+| RSK-003 | Guard interlock failure | Interlock does not stop the spindle | Operator injury | 9 | 2 | 3 | Interlock test at start of qualification | 05_sample_risk_assessment.xlsx, sheet 'Risk assessment (sample)' row 5 | REQ-006 |
+| RSK-004 | Air pressure variation | Supply pressure too low | Clamping or tool change failure | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | Proposed: verify by the linked tests and define a control in the approved procedure | VPA suggestion (not from a source document) | REQ-003, REQ-027 |
+| RSK-005 | Positioning inaccuracy | Axis error larger than specified | Out-of-tolerance parts | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | Proposed: verify by the linked tests and define a control in the approved procedure | VPA suggestion (not from a source document) | REQ-004 |
+| RSK-006 | Emergency stop failure | Stop button inoperative or unreachable | Operator injury | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | Proposed: verify by the linked tests and define a control in the approved procedure | VPA suggestion (not from a source document) | REQ-007 |
+| RSK-007 | Alarm failure | Fault condition not signaled | Defects or damage go unnoticed | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | Proposed: verify by the linked tests and define a control in the approved procedure | VPA suggestion (not from a source document) | REQ-012, REQ-013 |
+| RSK-008 | Incorrect installation | Machine not level | Accuracy drift over time | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | Proposed: verify by the linked tests and define a control in the approved procedure | VPA suggestion (not from a source document) | REQ-008, REQ-016 |
+| RSK-009 | Calibration failure | Instrument out of calibration | Wrong accept or reject decisions | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | Proposed: verify by the linked tests and define a control in the approved procedure | VPA suggestion (not from a source document) | REQ-024, REQ-025, REQ-026, REQ-027 |
+| RSK-010 | Uncontrolled program change | Unauthorized edit of a program | Wrong parts produced | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | Proposed: verify by the linked tests and define a control in the approved procedure | VPA suggestion (not from a source document) | REQ-030 |
+| RSK-011 | Process interruption | Unplanned stop during a batch | Scrap and traceability gaps | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | REQUIRES ENGINEERING INPUT | Proposed: verify by the linked tests and define a control in the approved procedure | VPA suggestion (not from a source document) | REQ-029 |
